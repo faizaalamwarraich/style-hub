@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#top"><i class="fas fa-store"></i>Style Hub</a>
+      </div>
+      <div class="nav-search">
+        <div class="search-container">
+          <input type="text" class="search-input" placeholder="Search products..." />
+          <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+          <li class="dropdown">
+            <a href="#mens-wear" class="nav-link">Men <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#mens-wear" class="dropdown-link">Summers</a></li>
+              <li><a href="#mens-wear" class="dropdown-link">Winters</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="#womens-wear" class="nav-link">Women <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#womens-wear" class="dropdown-link">Summers</a></li>
+              <li><a href="#womens-wear" class="dropdown-link">Winters</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <a href="#" class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+      </a>
+      <div class="nav-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <section id="top" class="hero-section">
+    <div id="heroCarousel" class="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="carousel-image hero-image hero1"></div>
+          <div class="carousel-overlay">
+            <div class="carousel-content">
+              <h1 class="carousel-title">Discover the Latest Trends</h1>
+              <h3 class="carousel-subtitle">Shop our new arrivals and upgrade your wardrobe today.</h3>
+            </div>
+          </div>
+        </div>
+  
+        <div class="carousel-item">
+          <div class="carousel-image hero-image hero2"></div>
+          <div class="carousel-overlay">
+            <div class="carousel-content">
+              <h1 class="carousel-title">Exclusive Summer Collection</h1>
+              <h3 class="carousel-subtitle">Limited edition styles perfect for the season.</h3>
+            </div>
+          </div>
+        </div>
+  
+        <div class="carousel-item">
+          <div class="carousel-image hero-image hero3"></div>
+          <div class="carousel-overlay">
+            <div class="carousel-content">
+              <h1 class="carousel-title">New Accessories Arrived</h1>
+              <h3 class="carousel-subtitle">Complete your style with our latest accessories.</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <button class="carousel-control carousel-control-prev">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="carousel-control carousel-control-next">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+  
+      <div class="carousel-indicators">
+        <button class="indicator active" aria-label="Slide 1"></button>
+        <button class="indicator" aria-label="Slide 2"></button>
+        <button class="indicator" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="mens-wear" class="product-section">
+    <h2 class="section-title">Men's Wear</h2>
+    <div class="product-grid">
+      <div class="product-card" onclick="openProductModal('Men Shirt', 'A stylish men\'s shirt.', 49.99, 'men1.jpg')">
+        <img src="men1.jpg" alt="Men Shirt">
+        <h3>Men Shirt</h3>
+        <p>$49.99</p>
+      </div>
+      <div class="product-card" onclick="openProductModal('Men Jacket', 'Warm & trendy jacket.', 89.99, 'men2.jpg')">
+        <img src="men2.jpg" alt="Men Jacket">
+        <h3>Men Jacket</h3>
+        <p>$89.99</p>
+      </div>
+      <div class="product-card" onclick="openProductModal('Men Jeans', 'Comfortable jeans.', 59.99, 'men3.jpg')">
+        <img src="men3.jpg" alt="Men Jeans">
+        <h3>Men Jeans</h3>
+        <p>$59.99</p>
+      </div>
+      <div class="product-card" onclick="openProductModal('Men t shirt', 'Casual t shirt.', 69.99, 'men4.jpg')">
+        <img src="men4.jpg" alt="Men T shirt">
+        <h3>Men T shirt</h3>
+        <p>$69.99</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="womens-wear" class="product-section">
+    <h2 class="section-title">Women's Wear</h2>
+    <div class="product-grid">
+      <div class="product-card" onclick="openProductModal('Women Dress', 'Elegant evening dress.', 79.99, 'women1.jpg')">
+        <img src="women1.jpg" alt="Women Dress">
+        <h3>Women Dress</h3>
+        <p>$79.99</p>
+      </div>
+      <div class="product-card" onclick="openProductModal('Women pants', 'Light pants.', 39.99, 'women2.jpg')">
+        <img src="women2.jpg" alt="Women Pant">
+        <h3>Women Pant</h3>
+        <p>$39.99</p>
+      </div>
+      <div class="product-card" onclick="openProductModal('Women Skirt', 'Classic skirt.', 44.99, 'women3.jpg')">
+        <img src="women3.jpg" alt="Women Skirt">
+        <h3>Women Skirt</h3>
+        <p>$44.99</p>
+      </div>
+      <div class="product-card" onclick="openProductModal('Women top', 'Stylish top.', 59.99, 'women4.jpg')">
+        <img src="women4.jpg" alt="Women Top">
+        <h3>Women Top</h3>
+        <p>$59.99</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeProductModal()">&times;</span>
+      <img id="modalImage" src="" alt="Product">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <p id="modalPrice" class="modal-price"></p>
+      <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <button class="faq-question">What is StyleHub?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>StyleHub is your go-to online fashion store offering trendy, affordable, and high-quality apparel for men and women.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Do you offer free shipping?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>Yes, we offer free shipping on all orders above $50 within the continental United States.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">What is your return policy?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>You can return any unworn and unused items within 30 days of purchase for a full refund or exchange.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">How can I track my order?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>Once your order ships, you’ll receive a tracking link via email so you can follow your package’s journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>StyleHub</h3>
+        <p>Your go-to destination for trendy and affordable fashion.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#top">About Us</a></li>
+          <li><a href="#top">Contact</a></li>
+          <li><a href="#top">FAQ</a></li>
+          <li><a href="#top">Privacy Policy</a></li>
+          <li><a href="#top">Return Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 StyleHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
